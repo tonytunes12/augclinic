@@ -1,0 +1,85 @@
+.filter-btn {
+    padding: 6px 15px;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    background: white;
+    color: var(--muted);
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .15s;
+}
+
+.filter-btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.filter-btn.active {
+    background: var(--accent);
+    color: white;
+    border-color: var(--accent);
+}
+
+@media (max-width: 900px) {
+    .overview-grid, .chart-grid, .staff-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* ── Responsive overrides ── */
+@media (max-width: 900px) {
+    .two-col, .overview-grid, .chart-grid, .staff-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr 1fr !important;
+    }
+
+    .consult-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media (max-width: 600px) {
+    .info-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    table {
+        min-width: 400px;
+    }
+
+    .modal-overlay {
+        align-items: flex-end;
+        padding: 0;
+    }
+
+    .modal {
+        border-radius: 14px 14px 0 0 !important;
+        max-width: 100% !important;
+        max-height: 92vh;
+    }
+
+    .btn {
+        font-size: 0.82rem;
+    }
+
+    .card-header {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 380px) {
+    .content {
+        padding: 10px;
+    }
+
+    th, td {
+        padding: 8px 10px;
+        font-size: 0.8rem;
+    }
+}
